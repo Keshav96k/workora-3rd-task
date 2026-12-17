@@ -1,0 +1,8 @@
+pandas>=2.2,<3.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+reportlab>=4.0
+notebook>=7.0
+nbformat>=5.9
+nbclient>=0.10

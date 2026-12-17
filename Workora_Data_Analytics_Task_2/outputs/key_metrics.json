@@ -1,0 +1,21 @@
+{
+  "snapshot_date": "30 November 2026",
+  "customers_in_sample": 5000,
+  "active_customers_snapshot": 3943,
+  "all_time_churned_customers": 1057,
+  "overall_churn_rate": 0.2114,
+  "period_start": "2025-12-01",
+  "period_end_inclusive": "2026-11-30",
+  "period_customers_left": 646,
+  "period_active_at_start_total": 35831,
+  "baseline_weighted_monthly_churn_rate": 0.018029080963411572,
+  "monthly_churn_rate_simple_mean": 0.018105235588280144,
+  "mrr_snapshot_inr": 3759785.0,
+  "mrr_lost_12m_inr": 640954.0,
+  "average_monthly_mrr_lost_inr": 53412.833333333336,
+  "arpu_inr": 953.5341110829318,
+  "gross_margin": 0.6,
+  "expected_lifetime_months": 55.46594427244582,
+  "clv_inr": 31733.20192032123,
+  "mrr_lost_12m_customers": 646
+}

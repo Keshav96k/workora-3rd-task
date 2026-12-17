@@ -1,0 +1,8 @@
+check,passed,issue_rows,meaning
+Each CustomerID appears once,True,0,Duplicate CustomerID values
+ChurnDate is filled exactly when Churned = Yes,True,0,Rows where churn status and date presence disagree
+SignupDate is not after ChurnDate,True,0,Leavers whose signup date is after their churn date
+No SignupDate or ChurnDate is after 30 Nov 2026,True,0,Dates beyond the snapshot date
+No blanks outside optional churn fields,True,0,Missing values in required columns
+TotalChargesINR is within 5% of MonthlyChargeINR x TenureMonths,True,0,Rows outside the 5% tolerance
+Key category labels have no leading/trailing spaces,True,0,Category values with extra surrounding spaces

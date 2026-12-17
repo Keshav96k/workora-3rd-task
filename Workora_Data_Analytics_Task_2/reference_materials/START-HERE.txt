@@ -1,0 +1,109 @@
+WORKORA TASK KIT
+Data Analytics - Task 2 of 7: Customer Churn Analysis
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+Zephyrlink Fibre is a made-up home broadband company. It started in Mumbai,
+Bengaluru and Pune in January 2023 and now sells fibre internet plans in
+more than 40 Indian cities. You will analyse 5,000 of its customer accounts
+to find out how many customers leave, what that costs (monthly churn rate,
+MRR lost, customer lifetime value), and which groups leave most by contract
+type, tenure and payment method. You will finish with charts and practical
+recommendations to reduce churn.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-churn-metrics-guide.pdf
+    The ideas in plain words, the data checks, every measure with its
+    formula, two worked examples, Excel and Python steps for each part of
+    the task, two finished example charts, how to check your work and common
+    problems.
+- 2-churn-workbook.xlsx
+    For Excel users: the data with real dates, plus sheets for churn by
+    group, monthly churn and MRR lost, and MRR and CLV, each with example
+    formulas filled in.
+- 3-churn-report-template.docx
+    Your report section by section: summary, data checks, key numbers, churn
+    by group, chart pages and recommendations (with a filled-in example).
+- 4-churn-starter.ipynb
+    A Python notebook with the data checks, overall churn and one grouping
+    with a finished chart, plus cells for monthly churn, MRR, CLV and the
+    required charts.
+- zephyrlink_customers_nov2026.csv
+    The data: 5,000 customer accounts on 30 Nov 2026, already cleaned, with
+    charges, tenure, support tickets and churn details.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-churn-metrics-guide.pdf, including the worked example with
+    made-up numbers.
+2.  Run the five data checks and note the results.
+3.  Work out the overall churn rate and the monthly churn rate for each
+    month from December 2025 to November 2026, with the MRR lost each month.
+4.  Work out MRR, ARPU and CLV (gross margin 60%).
+5.  Compare churn rates by contract type, tenure band and payment method,
+    with group sizes.
+6.  Make at least a bar chart, a box plot and a heatmap, each with a title
+    that states the finding.
+7.  Write three to five recommendations, each with an action, target
+    customers and a way to measure it.
+8.  Build your report with 3-churn-report-template.docx and save it as PDF
+    (or make slides).
+
+WHAT TO HAND IN
+---------------
+- Your churn report as a PDF, or a Google Slides link. If you used Python or
+  Excel, add a link to your notebook or workbook.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Monthly churn rate, MRR lost and CLV follow the definitions in the
+    guide, with your working shown.
+[ ] Groups are compared as rates, with the number of customers in each.
+[ ] You have at least one bar chart, one box plot and one heatmap, each with
+    a finding as its title.
+[ ] Every recommendation is linked to a finding and says how to measure its
+    effect.
+[ ] Your name and "Workora Data Analytics Task 2" are on the report.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- pandas user guide
+    https://pandas.pydata.org/docs/user_guide/index.html
+    Reading CSV files, missing data, text cleaning, dates and grouping, with
+    examples.
+- Matplotlib: plot types and tutorials
+    https://matplotlib.org/stable/plot_types/index.html
+    Bar charts, box plots, line charts and heatmaps, with code you can copy.
+- seaborn tutorial
+    https://seaborn.pydata.org/tutorial.html
+    Grouped bar charts, box plots and heatmaps with less code.
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data files.
+- Microsoft Excel help
+    https://support.microsoft.com/en-us/excel
+    Search for Remove Duplicates, TRIM, VLOOKUP, COUNTIFS and PivotTables.
+
+PLEASE NOTE
+-----------
+- Zephyrlink Fibre is a made-up company, and all the data in this kit is
+  made up for practice. City names and map positions are real; everything
+  measured about them is invented. Do not use the numbers for business
+  decisions.
+- The notebook runs in Google Colab or Jupyter. In Colab: File > Upload
+  notebook, then use the Files panel (the folder button in the left sidebar
+  of Colab) to upload the data file before you run the cells.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

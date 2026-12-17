@@ -1,0 +1,5 @@
+PaymentMethod,customers,left,churn_rate
+Cash at store,789,212,0.26869455006337134
+Net banking,831,201,0.24187725631768953
+UPI AutoPay,2317,445,0.19205869659041863
+Credit card,1063,199,0.187206020696143
